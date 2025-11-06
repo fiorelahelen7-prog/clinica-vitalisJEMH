@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clínica Vitalis — Salud Integral</title>
+  <meta name="description" content="Clínica Vitalis: medicina general, prevención y control de enfermedades crónicas. Reserva tu cita en línea." />
+  <style>
+    :root{--accent:#2b8a78;--muted:#6b7280;--bg:#f7faf9;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a}
+    header{background:linear-gradient(90deg, rgba(43,138,120,0.08), rgba(43,138,120,0)); padding:34px 24px}
+    .container{max-width:1100px; margin:0 auto}
+    .brand{display:flex; gap:16px; align-items:center}
+    .mark{width:68px; height:68px; border-radius:12px; background:var(--accent); color:white; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:18px}
+    h1{margin:0; font-size:22px}
+    p.lead{margin:6px 0 0; color:var(--muted)}
+    nav{margin-top:18px; display:flex; gap:12px; flex-wrap:wrap}
+    .btn{background:var(--accent); color:white; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600}
+
+    main{padding:28px 24px}
+    .grid{display:grid; grid-template-columns:1fr 360px; gap:24px; max-width:1100px; margin:0 auto}
+    .card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+
+    .hero{display:flex; gap:18px; align-items:center}
+    .hero .info{flex:1}
+    .hero h2{margin:0 0 6px}
+    .services{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+    .service{padding:12px; border-radius:10px; border:1px solid #eef2f4}
+
+    form label{display:block; font-size:13px; color:var(--muted); margin-bottom:6px}
+    input, textarea, select{width:100%; padding:10px; border-radius:8px; border:1px solid #e6e9ec}
+    .muted{color:var(--muted); font-size:14px}
+    footer{padding:18px 24px; text-align:center; color:var(--muted); font-size:13px}
+
+    @media (max-width:900px){.grid{grid-template-columns:1fr} .services{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="mark">V</div>
+        <div>
+          <h1>Clínica Vitalis — Salud Integral</h1>
+          <p class="lead">Atención en medicina general y programas de prevención. Tu bienestar, nuestra prioridad.</p>
+        </div>
+      </div>
+      <nav style="margin-top:12px">
+        <a class="btn" href="#cita">Pedir cita</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Nuestro equipo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section>
+        <div class="card hero">
+          <div class="info">
+            <h2>Bienvenido a Clínica Vitalis</h2>
+            <p class="muted">Brindamos atención médica personalizada, controles de enfermedades crónicas, consejos preventivos y certificados médicos. Atención humana y profesional.</p>
+            <p style="margin-top:12px"><strong>Horario:</strong> Lunes a sábado, 8:00 a.m. – 8:00 p.m.</p>
+            <p style="margin-top:6px"><strong>Dirección:</strong> Av. Salud N°123, Lima — Perú</p>
+            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn" href="#cita">Reservar cita</a>
+              <a href="#manual" style="padding:10px 14px; border-radius:8px; border:1px solid #e6eef0; text-decoration:none">Descargar manual</a>
+            </div>
+          </div>
+          <div style="width:220px; text-align:center">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='140'><rect rx='12' width='100%' height='100%' fill='%23ecfdf7'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%232b8a78' font-size='18' font-family='Arial'>Clínica Vitalis</text></svg>" alt="logo" style="border-radius:10px; width:100%; height:auto"/>
+          </div>
+        </div>
+
+        <div id="servicios" class="card" style="margin-top:16px">
+          <h3>Servicios</h3>
+          <div class="services" style="margin-top:10px">
+            <div class="service">
+              <strong>Consultas de medicina general</strong>
+              <p class="muted">Evaluación, diagnóstico y manejo de enfermedades agudas y crónicas.</p>
+            </div>
+            <div class="service">
+              <strong>Control de hipertensión y diabetes</strong>
+              <p class="muted">Controles periódicos, educación y ajuste terapéutico.</p>
+            </div>
+            <div class="service">
+              <strong>Exámenes de laboratorio básicos</strong>
+              <p class="muted">Glucemia, hemograma, perfil lipídico y más.</p>
+            </div>
+            <div class="service">
+              <strong>Programas preventivos</strong>
+              <p class="muted">Vacunación, despistaje y consejería nutricional.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="equipo" class="card" style="margin-top:16px">
+          <h3>Nuestro equipo</h3>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px">
+            <div style="flex:1; min-width:180px">
+              <strong>Dr. Jhonatan Martinez</strong>
+              <p class="muted">Médico general — Director Médico. Especialista en atención primaria con 12 años de experiencia.</p>
+            </div>
+            <div style="flex:1; min-width:180px">
+              <strong>Lic. Joao</strong>
+              <p class="muted">Enfermero jefe — Coordinadora de atención y control de pacientes crónicos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="manual" class="card" style="margin-top:16px">
+          <h3>Manual resumido (versión para pacientes y personal)</h3>
+          <ol style="padding-left:18px">
+            <li><strong>Registro:</strong> El paciente debe registrarse en recepción antes de la consulta.</li>
+            <li><strong>Agendamiento:</strong> Atención con cita previa; emergencias serán priorizadas.</li>
+            <li><strong>Confidencialidad:</strong> Se asegura el manejo seguro de datos médicos.</li>
+            <li><strong>Políticas:</strong> Puntualidad y uso de mascarilla en sala de espera.</li>
+            <li><strong>Servicios a domicilio:</strong> Disponibles según programación.</li>
+          </ol>
+          <p class="muted" style="margin-top:8px">¿Necesitas el manual completo en PDF con portada institucional? Pulsa <a href="#">aquí</a> para solicitarlo.</p>
+        </div>
+
+      </section>
+
+      <aside>
+        <div id="cita" class="card">
+          <h3>Agendar cita</h3>
+          <form id="formCita" style="margin-top:10px">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" required placeholder="Juan Pérez" />
+
+            <label for="telefono" style="margin-top:8px">Teléfono / WhatsApp</label>
+            <input id="telefono" required placeholder="+51 9xx xxx xxx" />
+
+            <label for="servicio" style="margin-top:8px">Servicio</label>
+            <select id="servicio">
+              <option>Consulta medicina general</option>
+              <option>Control de hipertensión/diabetes</option>
+              <option>Certificado médico</option>
+              <option>Consejería nutricional</option>
+            </select>
+
+            <label for="fecha" style="margin-top:8px">Fecha y hora</label>
+            <input id="fecha" type="datetime-local" />
+
+            <label for="nota" style="margin-top:8px">Breve motivo</label>
+            <textarea id="nota" rows="3" placeholder="Ej: control de presión, solicitud de certificado..."></textarea>
+
+            <button type="submit" class="btn" style="width:100%; margin-top:12px">Enviar solicitud</button>
+
+            <p id="respuesta" class="muted" style="margin-top:8px; display:none"></p>
+          </form>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4>Contacto</h4>
+          <p class="muted" style="margin-top:6px">Tel: 931 083 636<br/>Email: ClinicaVitalis@gmail.com</p>
+          <p style="margin-top:8px"><strong>Ubicación</strong><br/><span class="muted">Av. Salud N°123, Lima</span></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4>Redes</h4>
+          <p class="muted">Síguenos en: Facebook / Instagram / WhatsApp</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Clínica Vitalis — Todos los derechos reservados • Política de privacidad
+  </footer>
+
+<script>
+  document.getElementById('formCita').addEventListener('submit', function(e){
+    e.preventDefault();
+    const nombre = document.getElementById('nombre').value.trim();
+    const telefono = document.getElementById('telefono').value.trim();
+    const servicio = document.getElementById('servicio').value;
+    const fecha = document.getElementById('fecha').value;
+    const nota = document.getElementById('nota').value.trim();
+    const respuesta = document.getElementById('respuesta');
+    if(!nombre || !telefono){ alert('Por favor completa nombre y teléfono.'); return}
+
+    // Simulación de envío — en producción conectar a backend
+    respuesta.style.display='block';
+    respuesta.textContent = 'Solicitud enviada. Te contactaremos al ' + telefono + ' para confirmar la cita.';
+    this.reset();
+  });
+</script>
+</body>
+</html>
